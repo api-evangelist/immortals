@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Immortals is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/immortals
+Immortals, founded by Bryan Johnson and Kate Tolo, offers longevity medicine and biomarker testing services. The company provides prescription weight‑loss and peptide treatments, a suite of health‑signal monitoring tools, and a subscription model for personalized longevity protocols. Immortals aims to extend human healthspan through advanced therapeutics and data‑driven health insights.
+
+**Areas:** Company · Longevity · Medicine · Biomarker · Health
+
+## Immortals on APIs.io
+
+Everything profiled for Immortals is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/immortals/](https://apis.io/providers/immortals/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Immortals Catalog API](https://apis.io/apis/immortals/immortals-catalog-api/) — Public product catalog API for Immortals storefront
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Immortals Agentic Access](https://apis.io/agentic-access/immortals/immortals-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [AjaxProduct](https://apis.io/schemas/immortals/immortals-ajax-product/)
+- [CatalogResponse](https://apis.io/schemas/immortals/immortals-catalog-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Immortals Context](https://apis.io/jsonld/immortals/immortals-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Immortals API Rules](https://apis.io/rules/immortals/immortals-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Immortals Domain Security](https://apis.io/security/immortals/immortals-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://immortals.com)
+- [Getting started](https://changelog.immortals.com/onboarding-refresh)
+- [Sign up](https://id.immortals.com/signup?callbackURL=https%3A%2F%2Fapp.immortals.com%2F)
+- [Terms of service](https://immortals.com/policies/terms-of-service)
+- [Privacy policy](https://immortals.com/policies/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 42.0** — developing · rubric 0.30.0 · scored 2026-12-04
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 66.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 27.7 |
+
+**Agent readiness 45.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.8** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/immortals/](https://apis.io/providers/immortals/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Immortals: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/immortals/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
